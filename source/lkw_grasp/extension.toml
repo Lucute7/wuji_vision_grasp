@@ -1,0 +1,19 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+readme = "README.md"
+title = "LKW Grasp"
+author = "LKW"
+maintainer = "LKW"
+description = "External IsaacLab project for Wuji visual grasp training."
+repository = ""
+keywords = ["isaaclab", "grasp", "wuji"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_assets" = {}
+"isaaclab_rl" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "lkw_grasp"

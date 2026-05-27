@@ -1,0 +1,8 @@
+{
+    "urdf_path": {
+        "WUJI": "data/urdf/WUJI/urdf/WUJI.urdf"
+    },
+    "meshes_path": {
+        "WUJI": "data/urdf/WUJI/meshes"
+    }
+}

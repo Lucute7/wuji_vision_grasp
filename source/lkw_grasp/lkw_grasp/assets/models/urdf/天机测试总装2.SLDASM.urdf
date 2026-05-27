@@ -1,0 +1,3873 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="天机测试总装2.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.012817 0.00039207 0.085222"
+        rpy="0 0 0" />
+      <mass
+        value="46.5" />
+      <inertia
+        ixx="0.092692"
+        ixy="-0.0001206"
+        ixz="-0.00022207"
+        iyy="0.05293"
+        iyz="-9.9077E-05"
+        izz="0.11831" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="body_link">
+    <inertial>
+      <origin
+        xyz="0.0017379 -0.0001009 0.30885"
+        rpy="0 0 0" />
+      <mass
+        value="31.504" />
+      <inertia
+        ixx="1.3486"
+        ixy="2.9289E-06"
+        ixz="0.00011451"
+        iyy="1.3838"
+        iyz="4.3865E-16"
+        izz="0.39756" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="body_joint"
+    type="fixed">
+    <origin
+      xyz="0 0 0.255"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="body_link" />
+    <axis
+      xyz="0 0 0" />
+    <limit
+      lower="-3.1416"
+      upper="3.1416"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_body_link">
+    <inertial>
+      <origin
+        xyz="1.4744E-17 0.035177 -8.8572E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.1962" />
+      <inertia
+        ixx="0.00069148"
+        ixy="-8.2399E-20"
+        ixz="7.0335E-20"
+        iyy="0.00067511"
+        iyz="1.7157E-06"
+        izz="0.0006942" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_body_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_body_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_body_joint"
+    type="fixed">
+    <origin
+      xyz="0 0.1035 1.178"
+      rpy="0 0 0" />
+    <parent
+      link="body_link" />
+    <child
+      link="left_body_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="left_shoulder_pitch_link">
+    <inertial>
+      <origin
+        xyz="0.0017134 0.067894 -1.2962E-06"
+        rpy="0 0 0" />
+      <mass
+        value="1.9705" />
+      <inertia
+        ixx="0.0019423"
+        ixy="3.0798E-05"
+        ixz="-2.7612E-08"
+        iyy="0.00085831"
+        iyz="2.5212E-08"
+        izz="0.0016264" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0842 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_body_link" />
+    <child
+      link="left_shoulder_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_shoulder_roll_link">
+    <inertial>
+      <origin
+        xyz="-0.032514 -1.4881E-05 -0.047706"
+        rpy="0 0 0" />
+      <mass
+        value="2.244" />
+      <inertia
+        ixx="0.0045323"
+        ixy="-8.0788E-08"
+        ixz="-8.2728E-05"
+        iyy="0.0054128"
+        iyz="-2.095E-08"
+        izz="0.002352" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_roll_joint"
+    type="revolute">
+    <origin
+      xyz="0.031 0.090315 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_pitch_link" />
+    <child
+      link="left_shoulder_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="3.1416"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_shoulder_yaw_link">
+    <inertial>
+      <origin
+        xyz="-0.00090364 -0.0058494 -0.086668"
+        rpy="0 0 0" />
+      <mass
+        value="1.9242" />
+      <inertia
+        ixx="0.0017981"
+        ixy="8.6204E-06"
+        ixz="2.463E-05"
+        iyy="0.0015324"
+        iyz="0.00021062"
+        izz="0.0010668" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_shoulder_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="-0.031 -1.4802E-05 -0.14349"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_roll_link" />
+    <child
+      link="left_shoulder_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_elbow_link">
+    <inertial>
+      <origin
+        xyz="-0.021929 0.0077609 -0.037399"
+        rpy="0 0 0" />
+      <mass
+        value="1.6085" />
+      <inertia
+        ixx="0.0022186"
+        ixy="-9.7428E-06"
+        ixz="4.707E-05"
+        iyy="0.0027058"
+        iyz="-0.00028205"
+        izz="0.0014374" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_elbow_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_elbow_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_elbow_joint"
+    type="revolute">
+    <origin
+      xyz="0.0235 -0.018 -0.1435"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_yaw_link" />
+    <child
+      link="left_elbow_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-2.5307"
+      upper="1.0472"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_wrist_yaw_link">
+    <inertial>
+      <origin
+        xyz="4.5005E-05 -3.8482E-07 -0.086087"
+        rpy="0 0 0" />
+      <mass
+        value="2.0883" />
+      <inertia
+        ixx="0.0031821"
+        ixy="1.9525E-08"
+        ixz="-5.7523E-06"
+        iyy="0.0037022"
+        iyz="-8.5379E-08"
+        izz="0.0016308" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wrist_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0235 0.018 -0.116"
+      rpy="0 0 0" />
+    <parent
+      link="left_elbow_link" />
+    <child
+      link="left_wrist_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_wrist_roll_link">
+    <inertial>
+      <origin
+        xyz="-0.045 0.004049 -1.2591E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.725" />
+      <inertia
+        ixx="0.00018866"
+        ixy="3.4377E-11"
+        ixz="3.9714E-10"
+        iyy="0.00021745"
+        iyz="-6.5972E-10"
+        izz="0.00020199" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wrist_roll_joint"
+    type="revolute">
+    <origin
+      xyz="0.045 0 -0.198"
+      rpy="0 0 0" />
+    <parent
+      link="left_wrist_yaw_link" />
+    <child
+      link="left_wrist_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.0472"
+      upper="1.0472"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_wrist_pitch_link">
+    <inertial>
+      <origin
+        xyz="4.1137E-06 0.020352 -0.037482"
+        rpy="0 0 0" />
+      <mass
+        value="0.6861" />
+      <inertia
+        ixx="0.00085599"
+        ixy="-6.5063E-08"
+        ixz="9.3824E-07"
+        iyy="0.0006443"
+        iyz="-3.8357E-05"
+        izz="0.00044469" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_wrist_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wrist_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="-0.045 -0.0255 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_wrist_roll_link" />
+    <child
+      link="left_wrist_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_body_Link">
+    <inertial>
+      <origin
+        xyz="0.014047 0.0013058 -0.034772"
+        rpy="0 0 0" />
+      <mass
+        value="0.3371" />
+      <inertia
+        ixx="9.8249E-05"
+        ixy="1.4757E-06"
+        ixz="-1.3374E-05"
+        iyy="0.00022798"
+        iyz="-3.948E-06"
+        izz="0.00021486" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_body_Link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_body_Link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_body_jiont"
+    type="fixed">
+    <origin
+      xyz="0.00036386 0.0255 -0.095"
+      rpy="0 0 0" />
+    <parent
+      link="left_wrist_pitch_link" />
+    <child
+      link="left_hand_body_Link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="left_hand_thumbPIP_link">
+    <inertial>
+      <origin
+        xyz="0.006969 -0.0037858 -0.0048857"
+        rpy="0 0 0" />
+      <mass
+        value="0.0075" />
+      <inertia
+        ixx="5.4741E-08"
+        ixy="-5.3256E-09"
+        ixz="-7.6132E-09"
+        iyy="5.3237E-08"
+        iyz="7.4024E-09"
+        izz="5.2818E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_thumbIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.019493 -0.0096875 -0.060225"
+      rpy="0.43667 -0.062074 0" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_hand_thumbPIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.59"
+      upper="0.06"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_thumbMP_link">
+    <inertial>
+      <origin
+        xyz="0.013193 -0.00278 -0.0070604"
+        rpy="0 0 0" />
+      <mass
+        value="0.0248" />
+      <inertia
+        ixx="2.624E-07"
+        ixy="-4.1511E-09"
+        ixz="-1.8244E-07"
+        iyy="5.5753E-07"
+        iyz="-1.9346E-09"
+        izz="4.2642E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_thumbMCP_joint"
+    type="revolute">
+    <origin
+      xyz="0.014264 -0.0027321 -0.0089604"
+      rpy="-0.069679 0.048382 -0.14416" />
+    <parent
+      link="left_hand_thumbPIP_link" />
+    <child
+      link="left_hand_thumbMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.12"
+      upper="0.93"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_thumbMIP_link">
+    <inertial>
+      <origin
+        xyz="0.012457 0.0031847 -0.0027663"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="1.2818E-07"
+        ixy="3.6814E-08"
+        ixz="3.4912E-10"
+        iyy="3.8425E-07"
+        iyz="6.0577E-11"
+        izz="3.8018E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_thumbMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.029688 -0.004731 -0.015383"
+      rpy="0.22035 0.66654 -0.19578" />
+    <parent
+      link="left_hand_thumbMP_link" />
+    <child
+      link="left_hand_thumbMIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.56"
+      upper="0.46"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_thumbDIP_link">
+    <inertial>
+      <origin
+        xyz="0.012247 -0.0025497 -0.0027521"
+        rpy="0 0 0" />
+      <mass
+        value="0.0247" />
+      <inertia
+        ixx="1.3694E-07"
+        ixy="-3.4232E-08"
+        ixz="2.3311E-10"
+        iyy="2.1735E-07"
+        iyz="-2.5356E-10"
+        izz="2.3773E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_thumbDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_thumbDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.028629 0.0047082 0.00019022"
+      rpy="0 0 0.52168" />
+    <parent
+      link="left_hand_thumbMIP_link" />
+    <child
+      link="left_hand_thumbDIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.56"
+      upper="0.46"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_indexPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 0.0013424 -0.00025829"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="8.499E-09"
+        ixy="9.3021E-15"
+        ixz="9.5792E-14"
+        iyy="1.0041E-08"
+        iyz="2.9336E-09"
+        izz="8.7949E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_indexPIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.033301 0.004767 -0.12537"
+      rpy="0.025348 -0.11043 -0.22613" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_hand_indexPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.56"
+      upper="0.16"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_indexMP_link">
+    <inertial>
+      <origin
+        xyz="0.0021884 0.0018248 -0.017267"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.3801E-07"
+        ixy="-3.9632E-09"
+        ixz="-9.6767E-08"
+        iyy="9.4503E-07"
+        iyz="3.1324E-08"
+        izz="1.8693E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_indexMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 0.0022326 -0.003901"
+      rpy="0.046582 0.12633 0.0058733" />
+    <parent
+      link="left_hand_indexPIP_link" />
+    <child
+      link="left_hand_indexMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.29"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_indexMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027545 0.0018395 -0.015441"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="1.9988E-11"
+        ixz="-3.4501E-10"
+        iyy="3.9563E-07"
+        iyz="-2.215E-08"
+        izz="1.2445E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_indexMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.0073313 0.00035074 -0.035982"
+      rpy="-0.04634 -0.12603 0.00027076" />
+    <parent
+      link="left_hand_indexMP_link" />
+    <child
+      link="left_hand_indexMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.55"
+      upper="0.48"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_indexDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0025059 0.0036491 -0.0098922"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2343E-08"
+        ixy="-8.7092E-10"
+        ixz="3.0542E-09"
+        iyy="5.9425E-08"
+        iyz="-1.2595E-08"
+        izz="1.4161E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_indexDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_indexDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0013424 -0.028969"
+      rpy="0 0 0" />
+    <parent
+      link="left_hand_indexMIP_link" />
+    <child
+      link="left_hand_indexDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.58"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_middlePIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 0.0013519 -0.00020294"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="1.023E-14"
+        ixz="1.3994E-13"
+        iyy="1.028E-08"
+        iyz="2.8726E-09"
+        izz="8.5564E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middlePIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middlePIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_middlePIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.011484 0.010463 -0.12354"
+      rpy="0 -5.0693E-05 0.00057944" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_hand_middlePIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.55"
+      upper="0.16"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_middleMP_link">
+    <inertial>
+      <origin
+        xyz="-7.047E-06 0.0018248 -0.017406"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.5028E-07"
+        ixy="1.9373E-11"
+        ixz="2.8976E-10"
+        iyy="9.4503E-07"
+        iyz="3.1574E-08"
+        izz="1.7466E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_middleMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 0.0023908 -0.0038061"
+      rpy="0.087266 0 0" />
+    <parent
+      link="left_hand_middlePIP_link" />
+    <child
+      link="left_hand_middleMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.4"
+      upper="0.31"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_middleMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027545 0.0024702 -0.015352"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="3.3483E-11"
+        ixz="-3.4355E-10"
+        iyy="3.9336E-07"
+        iyz="-3.3171E-08"
+        izz="1.2671E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_middleMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.0027344 0.00035074 -0.036619"
+      rpy="-0.087266 0.00043323 0.00026861" />
+    <parent
+      link="left_hand_middleMP_link" />
+    <child
+      link="left_hand_middleMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.54"
+      upper="0.48"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_middleDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0025059 0.004051 -0.0097344"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2342E-08"
+        ixy="-9.9559E-10"
+        ixz="3.0167E-09"
+        iyy="5.8317E-08"
+        iyz="-1.4404E-08"
+        izz="1.5266E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79608 0.79608 0.79608 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_middleDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_middleDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0025275 -0.02889"
+      rpy="0 0 0" />
+    <parent
+      link="left_hand_middleMIP_link" />
+    <child
+      link="left_hand_middleDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.58"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_ringPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 0.0013502 -0.00021428"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="1.3721E-14"
+        ixz="1.1305E-13"
+        iyy="1.0231E-08"
+        iyz="2.8867E-09"
+        izz="8.6049E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_ringPIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.009717 0.0079343 -0.11887"
+      rpy="0.0049225 0.090059 0.054679" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_hand_ringPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.56"
+      upper="0.15"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_ringMP_link">
+    <inertial>
+      <origin
+        xyz="-0.001646 0.0018248 -0.017328"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.4335E-07"
+        ixy="2.9925E-09"
+        ixz="7.2997E-08"
+        iyy="9.4503E-07"
+        iyz="3.1432E-08"
+        izz="1.8159E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_ringMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 0.0023587 -0.0038261"
+      rpy="0.079204 -0.094011 -0.0074505" />
+    <parent
+      link="left_hand_ringPIP_link" />
+    <child
+      link="left_hand_ringMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.3"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_ringMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027544 0.0023407 -0.015373"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="3.0092E-11"
+        ixz="-3.4361E-10"
+        iyy="3.939E-07"
+        iyz="-3.0917E-08"
+        izz="1.2617E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_ringMIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00072596 0.00035074 -0.036714"
+      rpy="-0.078805 0.094738 0.00026982" />
+    <parent
+      link="left_hand_ringMP_link" />
+    <child
+      link="left_hand_ringMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.55"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_ringDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0025058 0.0039688 -0.0097683"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2344E-08"
+        ixy="-9.691E-10"
+        ixz="3.0239E-09"
+        iyy="5.8558E-08"
+        iyz="-1.4039E-08"
+        izz="1.5027E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79608 0.79608 0.79608 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_ringDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_ringDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0022837 -0.02891"
+      rpy="0 0 0" />
+    <parent
+      link="left_hand_ringMIP_link" />
+    <child
+      link="left_hand_ringDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.57"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_pinkyPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 0.001346 -0.00023906"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="-3.2621E-15"
+        ixz="1.1998E-13"
+        iyy="1.0124E-08"
+        iyz="2.9147E-09"
+        izz="8.7117E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_pinkyPIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.030144 0.0031179 -0.10922"
+      rpy="0.033798 0.19165 0.17568" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_hand_pinkyPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.56"
+      upper="0.16"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_pinkyMP_link">
+    <inertial>
+      <origin
+        xyz="-0.0035871 0.0018248 -0.017032"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.1735E-07"
+        ixy="6.5135E-09"
+        ixz="1.5639E-07"
+        iyy="9.4503E-07"
+        iyz="3.0895E-08"
+        izz="2.0759E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_pinkyMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 0.0022879 -0.0038688"
+      rpy="0.061767 -0.20679 -0.012697" />
+    <parent
+      link="left_hand_pinkyPIP_link" />
+    <child
+      link="left_hand_pinkyMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.29"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_pinkyMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027544 0.0020566 -0.015413"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="2.3386E-11"
+        ixz="-3.4399E-10"
+        iyy="3.9495E-07"
+        iyz="-2.5956E-08"
+        izz="1.2512E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_pinkyMIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0048563 0.00035074 -0.036398"
+      rpy="-0.06032 0.2076 0.00027451" />
+    <parent
+      link="left_hand_pinkyMP_link" />
+    <child
+      link="left_hand_pinkyMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.56"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hand_pinkyDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0025058 0.0037879 -0.0098398"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2342E-08"
+        ixy="-9.1383E-10"
+        ixz="3.0423E-09"
+        iyy="5.9061E-08"
+        iyz="-1.3226E-08"
+        izz="1.4524E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79608 0.79608 0.79608 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_hand_pinkyDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hand_pinkyDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 0.0017499 -0.028947"
+      rpy="0 0 0" />
+    <parent
+      link="left_hand_pinkyMIP_link" />
+    <child
+      link="left_hand_pinkyDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.58"
+      upper="0.47"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_arm_camera_link1">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 5.55111512312578E-17 -0.00998131009607872"
+        rpy="0 0 0" />
+      <mass
+        value="0.0399214601836604" />
+      <inertia
+        ixx="3.46590670843399E-05"
+        ixy="4.30783677899116E-20"
+        ixz="1.6940658945086E-21"
+        iyy="2.65906708433981E-06"
+        iyz="-1.29735726098041E-21"
+        izz="3.46656849189626E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_arm_camera_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_arm_camera_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_arm_camera_joint1"
+    type="fixed">
+    <origin
+      xyz="0.13281 0 -0.00292"
+      rpy="0 0.61087 0" />
+    <parent
+      link="left_hand_body_Link" />
+    <child
+      link="left_arm_camera_link1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="left_arm_camera_lens_link1">
+    <inertial>
+      <origin
+        xyz="-2.77555756156289E-17 0 -0.000499999999999945"
+        rpy="0 0 0" />
+      <mass
+        value="0.000235619449019234" />
+      <inertia
+        ixx="1.64933614313464E-09"
+        ixy="-1.28920056428023E-26"
+        ixz="2.58493941422821E-25"
+        iyy="1.64933614313464E-09"
+        iyz="-5.13367698226964E-26"
+        izz="2.94524311274043E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_arm_camera_lens_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/left_arm_camera_lens_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_arm_camera_lens_joint1"
+    type="fixed">
+    <origin
+      xyz="0 0 -0.02"
+      rpy="0 0 0" />
+    <parent
+      link="left_arm_camera_link1" />
+    <child
+      link="left_arm_camera_lens_link1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="right_body_link">
+    <inertial>
+      <origin
+        xyz="8.2598E-17 -0.035177 -8.8572E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.1962" />
+      <inertia
+        ixx="0.00069148"
+        ixy="1.4259E-20"
+        ixz="-6.0772E-21"
+        iyy="0.00067511"
+        iyz="-1.7157E-06"
+        izz="0.0006942" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_body_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_body_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_body_joint"
+    type="fixed">
+    <origin
+      xyz="0 -0.1035 1.178"
+      rpy="0 0 0" />
+    <parent
+      link="body_link" />
+    <child
+      link="right_body_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="right_shoulder_pitch_link">
+    <inertial>
+      <origin
+        xyz="-0.001712 -0.067839 -1.2953E-06"
+        rpy="0 0 0" />
+      <mass
+        value="1.9705" />
+      <inertia
+        ixx="0.0019458"
+        ixy="3.0873E-05"
+        ixz="2.7613E-08"
+        iyy="0.00085951"
+        iyz="-2.5146E-08"
+        izz="0.0016299" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0842 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_body_link" />
+    <child
+      link="right_shoulder_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_shoulder_roll_link">
+    <inertial>
+      <origin
+        xyz="-0.021486 7.8528E-08 -0.047716"
+        rpy="0 0 0" />
+      <mass
+        value="2.244" />
+      <inertia
+        ixx="0.0045323"
+        ixy="-8.0787E-08"
+        ixz="8.2728E-05"
+        iyy="0.0054128"
+        iyz="2.0949E-08"
+        izz="0.002352" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_roll_joint"
+    type="revolute">
+    <origin
+      xyz="0.023 -0.0903 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_pitch_link" />
+    <child
+      link="right_shoulder_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-3.1416"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_shoulder_yaw_link">
+    <inertial>
+      <origin
+        xyz="0.00090364 0.0058494 -0.086668"
+        rpy="0 0 0" />
+      <mass
+        value="1.9242" />
+      <inertia
+        ixx="0.0017981"
+        ixy="8.6204E-06"
+        ixz="-2.463E-05"
+        iyy="0.0015324"
+        iyz="-0.00021062"
+        izz="0.0010668" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_shoulder_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="-0.023 0 -0.1435"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_roll_link" />
+    <child
+      link="right_shoulder_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_elbow_link">
+    <inertial>
+      <origin
+        xyz="-0.030071 -0.0077642 -0.037393"
+        rpy="0 0 0" />
+      <mass
+        value="1.6085" />
+      <inertia
+        ixx="0.0022186"
+        ixy="-9.7429E-06"
+        ixz="-4.707E-05"
+        iyy="0.0027058"
+        iyz="0.00028205"
+        izz="0.0014374" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_elbow_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_elbow_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_elbow_joint"
+    type="revolute">
+    <origin
+      xyz="0.0285 0.018003 -0.14351"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_yaw_link" />
+    <child
+      link="right_elbow_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.0472"
+      upper="2.5307"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_wrist_yaw_link">
+    <inertial>
+      <origin
+        xyz="4.6012E-05 2.0753E-06 -0.086087"
+        rpy="0 0 0" />
+      <mass
+        value="2.0883" />
+      <inertia
+        ixx="0.003182"
+        ixy="-3.0658E-08"
+        ixz="-5.8476E-06"
+        iyy="0.0037021"
+        iyz="8.5697E-08"
+        izz="0.0016308" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_yaw_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_yaw_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wrist_yaw_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0285 -0.018003 -0.11599"
+      rpy="0 0 0" />
+    <parent
+      link="right_elbow_link" />
+    <child
+      link="right_wrist_yaw_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.1067"
+      upper="3.1067"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_wrist_roll_link">
+    <inertial>
+      <origin
+        xyz="-0.045 -0.004049 -1.2591E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.725" />
+      <inertia
+        ixx="0.00018866"
+        ixy="3.4375E-11"
+        ixz="-3.9715E-10"
+        iyy="0.00021745"
+        iyz="6.5973E-10"
+        izz="0.00020199" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_roll_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_roll_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wrist_roll_joint"
+    type="revolute">
+    <origin
+      xyz="0.045 0 -0.198"
+      rpy="0 0 0" />
+    <parent
+      link="right_wrist_yaw_link" />
+    <child
+      link="right_wrist_roll_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.0472"
+      upper="1.0472"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_wrist_pitch_link">
+    <inertial>
+      <origin
+        xyz="6.7036E-07 -0.020433 -0.037482"
+        rpy="0 0 0" />
+      <mass
+        value="0.6861" />
+      <inertia
+        ixx="0.00085618"
+        ixy="6.4546E-08"
+        ixz="1.0079E-06"
+        iyy="0.00064429"
+        iyz="3.9643E-05"
+        izz="0.00044488" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_pitch_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_wrist_pitch_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wrist_pitch_joint"
+    type="revolute">
+    <origin
+      xyz="-0.045 0.0255 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_wrist_roll_link" />
+    <child
+      link="right_wrist_pitch_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_body_link">
+    <inertial>
+      <origin
+        xyz="0.014411 -0.0013054 -0.034771"
+        rpy="0 0 0" />
+      <mass
+        value="0.3371" />
+      <inertia
+        ixx="9.8248E-05"
+        ixy="-1.4734E-06"
+        ixz="-1.3372E-05"
+        iyy="0.00022798"
+        iyz="3.9486E-06"
+        izz="0.00021486" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_body_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.89804 0.91765 0.92941 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_body_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_body_jiont"
+    type="fixed">
+    <origin
+      xyz="0 -0.0255 -0.095"
+      rpy="0 0 0" />
+    <parent
+      link="right_wrist_pitch_link" />
+    <child
+      link="right_hand_body_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="right_hand_thumbPIP_link">
+    <inertial>
+      <origin
+        xyz="0.0076204 0.0029134 0.0013085"
+        rpy="0 0 0" />
+      <mass
+        value="0.0075" />
+      <inertia
+        ixx="4.399E-08"
+        ixy="7.3456E-09"
+        ixz="-6.822E-09"
+        iyy="4.7346E-08"
+        iyz="-1.7554E-09"
+        izz="4.8559E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_thumbIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.020166 0.0073614 -0.065199"
+      rpy="-0.43802 -0.050943 0.023845" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_hand_thumbPIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.06"
+      upper="1.59"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_thumbMP_link">
+    <inertial>
+      <origin
+        xyz="0.014525 -0.0027371 -0.0035963"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="1.853E-07"
+        ixy="4.8595E-09"
+        ixz="-1.2122E-07"
+        iyy="5.5751E-07"
+        iyz="2.574E-09"
+        izz="5.035E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_thumbMP_joint"
+    type="revolute">
+    <origin
+      xyz="0.013704 0.0078071 -0.0030779"
+      rpy="0.069597 0.0023422 0.11467" />
+    <parent
+      link="right_hand_thumbPIP_link" />
+    <child
+      link="right_hand_thumbMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.12"
+      upper="0.93"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_thumbMIP_link">
+    <inertial>
+      <origin
+        xyz="0.012733 0.0017814 -0.0027661"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="1.3921E-07"
+        ixy="6.3703E-08"
+        ixz="3.5313E-10"
+        iyy="3.732E-07"
+        iyz="7.6007E-11"
+        izz="3.8019E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_thumbMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.032571 -0.0007798 -0.0076155"
+      rpy="-0.411 0.28962 -0.22293" />
+    <parent
+      link="right_hand_thumbMP_link" />
+    <child
+      link="right_hand_thumbMIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.46"
+      upper="1.56"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_thumbDIP_link">
+    <inertial>
+      <origin
+        xyz="0.012476 0.00091109 -0.0027673"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="1.2939E-07"
+        ixy="2.2521E-08"
+        ixz="6.1058E-10"
+        iyy="2.249E-07"
+        iyz="-1.1961E-10"
+        izz="2.3773E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_thumbDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_thumbDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.028259 0.0065153 0.0002"
+      rpy="0 0 0" />
+    <parent
+      link="right_hand_thumbMIP_link" />
+    <child
+      link="right_hand_thumbDIP_link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.46"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_indexPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 -0.0013425 -0.00025817"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="-1.9946E-15"
+        ixz="-1.2407E-13"
+        iyy="1.0041E-08"
+        iyz="-2.9336E-09"
+        izz="8.7949E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_indexPIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.033665 -0.004767 -0.12537"
+      rpy="-0.025348 -0.11043 0.22613" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_hand_indexPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.16"
+      upper="1.56"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_indexMP_link">
+    <inertial>
+      <origin
+        xyz="0.0022024 -0.0018248 -0.017266"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.3787E-07"
+        ixy="4.0018E-09"
+        ixz="-9.7331E-08"
+        iyy="9.4503E-07"
+        iyz="-3.1319E-08"
+        izz="1.8707E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_indexMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 -0.0022327 -0.003901"
+      rpy="-0.046599 0.12633 -0.0058757" />
+    <parent
+      link="right_hand_indexPIP_link" />
+    <child
+      link="right_hand_indexMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.29"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_indexMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027456 -0.0018368 -0.015441"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="1.8761E-11"
+        ixz="3.4443E-10"
+        iyy="3.9563E-07"
+        iyz="2.2103E-08"
+        izz="1.2444E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_indexMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.0073621 -0.00034926 -0.035975"
+      rpy="0.046097 -0.1269 0.00027079" />
+    <parent
+      link="right_hand_indexMP_link" />
+    <child
+      link="right_hand_indexMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.48"
+      upper="1.55"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_indexDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0029941 -0.0036474 -0.0098928"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2343E-08"
+        ixy="-8.7125E-10"
+        ixz="-3.0558E-09"
+        iyy="5.9428E-08"
+        iyz="1.2587E-08"
+        izz="1.4156E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79608 0.79608 0.79608 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_indexDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_indexDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0013373 -0.028969"
+      rpy="0 0 0" />
+    <parent
+      link="right_hand_indexMIP_link" />
+    <child
+      link="right_hand_indexDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.58"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_middlePIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 -0.0013519 -0.00020294"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="1.0195E-14"
+        ixz="-1.3976E-13"
+        iyy="1.028E-08"
+        iyz="-2.8726E-09"
+        izz="8.5564E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middlePIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middlePIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_middlePIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.011848 -0.010463 -0.12354"
+      rpy="0 -5.0693E-05 -0.00057944" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_hand_middlePIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.16"
+      upper="1.55"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_middleMP_link">
+    <inertial>
+      <origin
+        xyz="7.0469E-06 -0.0018248 -0.017406"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.5028E-07"
+        ixy="1.9374E-11"
+        ixz="-2.8976E-10"
+        iyy="9.4503E-07"
+        iyz="-3.1574E-08"
+        izz="1.7466E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_middleMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 -0.0023908 -0.0038061"
+      rpy="-0.087266 0 0" />
+    <parent
+      link="right_hand_middlePIP_link" />
+    <child
+      link="right_hand_middleMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.4"
+      upper="0.31"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_middleMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027455 -0.0024702 -0.015352"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="3.3485E-11"
+        ixz="3.4355E-10"
+        iyy="3.9336E-07"
+        iyz="3.3171E-08"
+        izz="1.2671E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_middleMIP_joint"
+    type="revolute">
+    <origin
+      xyz="0.0027656 -0.00034926 -0.036616"
+      rpy="0.087267 -0.00043322 0.00026861" />
+    <parent
+      link="right_hand_middleMP_link" />
+    <child
+      link="right_hand_middleMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.48"
+      upper="1.54"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_middleDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0029942 -0.004051 -0.0097343"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2342E-08"
+        ixy="-9.9567E-10"
+        ixz="-3.017E-09"
+        iyy="5.8318E-08"
+        iyz="1.4404E-08"
+        izz="1.5266E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79608 0.79608 0.79608 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_middleDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_middleDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0025275 -0.02889"
+      rpy="0 0 0" />
+    <parent
+      link="right_hand_middleMIP_link" />
+    <child
+      link="right_hand_middleDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.58"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_ringPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 -0.0013502 -0.00021432"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="8.4991E-09"
+        ixy="1.0985E-14"
+        ixz="-1.221E-13"
+        iyy="1.0231E-08"
+        iyz="-2.8867E-09"
+        izz="8.6048E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_ringPIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0093532 -0.0079343 -0.11887"
+      rpy="-0.0049225 0.090059 -0.054679" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_hand_ringPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.15"
+      upper="1.56"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_ringMP_link">
+    <inertial>
+      <origin
+        xyz="-0.001632 -0.0018248 -0.017329"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.4346E-07"
+        ixy="-2.9539E-09"
+        ixz="7.2427E-08"
+        iyy="9.4503E-07"
+        iyz="-3.1435E-08"
+        izz="1.8148E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_ringMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 -0.0023587 -0.0038261"
+      rpy="-0.079204 -0.094011 0.0074505" />
+    <parent
+      link="right_hand_ringPIP_link" />
+    <child
+      link="right_hand_ringMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.3"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_ringMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027455 -0.0023413 -0.015373"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="3.1123E-11"
+        ixz="3.4407E-10"
+        iyy="3.939E-07"
+        iyz="3.0929E-08"
+        izz="1.2618E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_ringMIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00069471 -0.00034926 -0.036714"
+      rpy="0.078901 0.093872 0.0002698" />
+    <parent
+      link="right_hand_ringMP_link" />
+    <child
+      link="right_hand_ringMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.55"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_ringDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0029942 -0.0039692 -0.0097681"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2343E-08"
+        ixy="-9.6867E-10"
+        ixz="-3.023E-09"
+        iyy="5.8557E-08"
+        iyz="1.4041E-08"
+        izz="1.5029E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_ringDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_ringDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.002285 -0.02891"
+      rpy="0 0 0" />
+    <parent
+      link="right_hand_ringMIP_link" />
+    <child
+      link="right_hand_ringDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_pinkyPIP_link">
+    <inertial>
+      <origin
+        xyz="-0.00495 -0.001346 -0.00023915"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="8.499E-09"
+        ixy="1.0083E-14"
+        ixz="-9.63E-14"
+        iyy="1.0124E-08"
+        iyz="-2.9147E-09"
+        izz="8.7116E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyPIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.4 0.4 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyPIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_pinkyPIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.02978 -0.0031179 -0.10922"
+      rpy="-0.033798 0.19165 -0.17568" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_hand_pinkyPIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.16"
+      upper="1.56"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_pinkyMP_link">
+    <inertial>
+      <origin
+        xyz="-0.0035733 -0.0018248 -0.017035"
+        rpy="0 0 0" />
+      <mass
+        value="0.033" />
+      <inertia
+        ixx="9.1758E-07"
+        ixy="-6.4755E-09"
+        ixz="1.5586E-07"
+        iyy="9.4503E-07"
+        iyz="-3.0903E-08"
+        izz="2.0736E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyMP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyMP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_pinkyMP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.00495 -0.0022879 -0.0038688"
+      rpy="-0.061767 -0.20679 0.012697" />
+    <parent
+      link="right_hand_pinkyPIP_link" />
+    <child
+      link="right_hand_pinkyMP_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.41"
+      upper="0.29"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_pinkyMIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0027455 -0.0020588 -0.015413"
+        rpy="0 0 0" />
+      <mass
+        value="0.0165" />
+      <inertia
+        ixx="3.879E-07"
+        ixy="2.5206E-11"
+        ixz="3.4485E-10"
+        iyy="3.9494E-07"
+        iyz="2.5996E-08"
+        izz="1.2513E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyMIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.48235 0.48235 0.48235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyMIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_pinkyMIP_joint"
+    type="revolute">
+    <origin
+      xyz="-0.0048253 -0.00034926 -0.036402"
+      rpy="0.060578 0.20674 0.00027446" />
+    <parent
+      link="right_hand_pinkyMP_link" />
+    <child
+      link="right_hand_pinkyMIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.56"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hand_pinkyDIP_link">
+    <inertial>
+      <origin
+        xyz="-0.0029942 -0.0037893 -0.0098393"
+        rpy="0 0 0" />
+      <mass
+        value="0.0204" />
+      <inertia
+        ixx="6.2343E-08"
+        ixy="-9.1412E-10"
+        ixz="-3.0414E-09"
+        iyy="5.9058E-08"
+        iyz="1.3233E-08"
+        izz="1.4528E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyDIP_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.62745 0.62745 0.62745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_hand_pinkyDIP_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hand_pinkyDIP_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.0017541 -0.028947"
+      rpy="0 0 0" />
+    <parent
+      link="right_hand_pinkyMIP_link" />
+    <child
+      link="right_hand_pinkyDIP_link" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-0.47"
+      upper="1.58"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_arm_camera_link1">
+    <inertial>
+      <origin
+        xyz="5.5511E-17 5.5511E-17 -0.0099813"
+        rpy="0 0 0" />
+      <mass
+        value="0.039921" />
+      <inertia
+        ixx="3.4659E-05"
+        ixy="3.8617E-20"
+        ixz="-3.3881E-21"
+        iyy="2.6591E-06"
+        iyz="2.7396E-21"
+        izz="3.4666E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_arm_camera_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_arm_camera_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_arm_camera_joint1"
+    type="fixed">
+    <origin
+      xyz="0.13318 0 -0.00292"
+      rpy="0 0.61087 0" />
+    <parent
+      link="right_hand_body_link" />
+    <child
+      link="right_arm_camera_link1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="right_arm_camera_lens_link1">
+    <inertial>
+      <origin
+        xyz="0 0 -0.0005"
+        rpy="0 0 0" />
+      <mass
+        value="0.00023562" />
+      <inertia
+        ixx="1.6493E-09"
+        ixy="1.5294E-25"
+        ixz="1.551E-25"
+        iyy="1.6493E-09"
+        iyz="-5.3898E-26"
+        izz="2.9452E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_arm_camera_lens_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/right_arm_camera_lens_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_arm_camera_lens_joint1"
+    type="fixed">
+    <origin
+      xyz="0 0 -0.02"
+      rpy="0 0 0" />
+    <parent
+      link="right_arm_camera_link1" />
+    <child
+      link="right_arm_camera_lens_link1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="head_camera_link">
+    <inertial>
+      <origin
+        xyz="0.0024769 -5.662E-17 -0.0086435"
+        rpy="0 0 0" />
+      <mass
+        value="0.028374" />
+      <inertia
+        ixx="2.4606E-05"
+        ixy="1.0881E-20"
+        ixz="-2.5801E-07"
+        iyy="1.5255E-06"
+        iyz="-7.8841E-21"
+        izz="2.434E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/head_camera_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/head_camera_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="head_camera_joint"
+    type="fixed">
+    <origin
+      xyz="0.07866 0 1.443"
+      rpy="0 0.5236 0" />
+    <parent
+      link="body_link" />
+    <child
+      link="head_camera_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="head_camera_lens_link">
+    <inertial>
+      <origin
+        xyz="0.0005 5.221E-19 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.00023562" />
+      <inertia
+        ixx="2.9452E-09"
+        ixy="-2.1237E-40"
+        ixz="-2.068E-24"
+        iyy="1.6493E-09"
+        iyz="-4.3078E-40"
+        izz="1.6493E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/head_camera_lens_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/head_camera_lens_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="head_camera_lens_joint"
+    type="fixed">
+    <origin
+      xyz="0.01 0 -0.01"
+      rpy="0 0 0" />
+    <parent
+      link="head_camera_link" />
+    <child
+      link="head_camera_lens_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="body_camera_link">
+    <inertial>
+      <origin
+        xyz="0.0024769 -4.0683E-18 -0.0086435"
+        rpy="0 0 0" />
+      <mass
+        value="0.028374" />
+      <inertia
+        ixx="2.4606E-05"
+        ixy="1.6974E-21"
+        ixz="-2.5801E-07"
+        iyy="1.5255E-06"
+        iyz="1.5618E-21"
+        izz="2.434E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_camera_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_camera_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="body_camera_joint"
+    type="fixed">
+    <origin
+      xyz="0.08866 0 0.793"
+      rpy="0 0.5236 0" />
+    <parent
+      link="body_link" />
+    <child
+      link="body_camera_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="body_camera_lens_link">
+    <inertial>
+      <origin
+        xyz="0.0005 5.221E-19 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.00023562" />
+      <inertia
+        ixx="2.9452E-09"
+        ixy="-7.4616E-38"
+        ixz="1.551E-24"
+        iyy="1.6493E-09"
+        iyz="-1.2627E-40"
+        izz="1.6493E-09" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_camera_lens_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://天机测试总装2.SLDASM/meshes/body_camera_lens_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="body_camera_lens_joint"
+    type="fixed">
+    <origin
+      xyz="0.01 0 -0.01"
+      rpy="0 0 0" />
+    <parent
+      link="body_camera_link" />
+    <child
+      link="body_camera_lens_link" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

@@ -1,0 +1,3 @@
+recursive-include lkw_grasp/assets *
+recursive-include lkw_grasp/tasks/direct/wuji_visual_grasp/prior_tra *
+recursive-include lkw_grasp/tasks/direct/wuji_visual_grasp/agents *.yaml
